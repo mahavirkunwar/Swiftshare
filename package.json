@@ -1,0 +1,32 @@
+{
+  "name": "swiftshare",
+  "version": "1.0.0",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build:exe": "electron-builder --win"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "SwiftShare File Transfer",
+  "build": {
+    "appId": "com.swiftshare.app",
+    "productName": "SwiftShare",
+    "win": {
+      "target": "nsis"
+    },
+    "directories": {
+      "output": "dist-exe"
+    },
+    "files": [
+      "main.js",
+      "backend/**/*",
+      "package.json"
+    ]
+  },
+  "devDependencies": {
+    "electron": "^42.2.0",
+    "electron-builder": "^26.8.1"
+  }
+}
